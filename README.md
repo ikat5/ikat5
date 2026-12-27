@@ -37,8 +37,7 @@ I'm an **AI and ML engineer and full-stack developer** from Bangladesh. I take a
 **Associate Officer, ICT Department · [Brikkho Bondhon Songstha](https://www.brikkhobondhonsongstha.org/meet-our-team)**<br>
 <sub>Environmental NGO in Bangladesh</sub>
 
-- Build the bilingual (বাংলা / English) **Android app** that staff use for projects, hiring, tasks and approvals.
-- Share the **backend** with Mehedi Hasan, who builds the website. The code is private.
+- Build the **Android app** and contribute to **backend development**.
 
 ## Toolbox
 

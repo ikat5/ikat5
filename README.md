@@ -1,6 +1,6 @@
-<img src="assets/hero.svg" width="100%" alt="ikat5: full-stack developer. Go, Python, Next.js.">
+<img src="assets/hero.svg" width="100%" alt="Ifta Kharul Alam Tarit: full-stack developer. Go, Python, Next.js.">
 
-**Full-stack developer working in Go, Python, Next.js, React Native and Kotlin.** I build complete products: the database, the API, the web app and the Android app. My work includes forecasting engines, a terrain-matching model, an ext4 file recovery engine and office software for an NGO.
+**I'm Ifta Kharul Alam Tarit, a full-stack developer working in Go, Python, Next.js, React Native and Kotlin.** I build complete products: the database, the API, the web app and the Android app. My work includes forecasting engines, a terrain-matching model, an ext4 file recovery engine and office software for an NGO.
 
 **Backend** Go, Python, FastAPI, Node.js, Spring Boot<br>
 **Web** Next.js, React, TypeScript, Tailwind CSS<br>
@@ -21,7 +21,7 @@
 | **[GeoNexus](https://github.com/ikat5/GeoNexus)** | Compares real elevation data with about 1.4 million Earth cells, then drives a rover on both worlds. React, Python, PyTorch. Built with Team G_SQUAD. | [Live app](https://ikat5-geonexus.hf.space) |
 | **[Files Recovery](https://github.com/ikat5/forensic_tools)** | Reads ext4 inodes, the jbd2 journal and raw file signatures to rebuild deleted files. Go. | [Download .deb](https://github.com/ikat5/forensic_tools/releases/tag/v1.0.0) |
 | **[SmartSales](https://github.com/ikat5/Smartsales)** | Six planning engines for companies in Sylhet, Bangladesh. I also built its Kotlin [Android app](https://github.com/ikat5/Smartsales/tree/main/mobile/android) for shops, dealers and salesmen, with location tracking that works offline. FastAPI, LightGBM, OR-Tools, PostGIS, Next.js. Team project. | [Live site](https://smartsales-web.onrender.com) |
-| **Brikkho Bondhon Songstha** | Bilingual (বাংলা / English) Android app for a Bangladeshi NGO, with a dashboard for each staff role. React Native, Expo, Node.js, MongoDB. Team project, private code. | [NGO website](https://www.brikkhobondhonsongstha.org) |
+| **Brikkho Bondhon Songstha** | Bilingual (বাংলা / English) Android app for a Bangladeshi NGO, with a dashboard for each staff role. I build the Android app and share the backend work with Mehedi Hasan, who builds the website. I am an Associate Officer in the ICT Department. React Native, Expo, Node.js, Express, MongoDB, Redis. Private code. | [NGO website](https://www.brikkhobondhonsongstha.org)<br>[Team](https://www.brikkhobondhonsongstha.org/meet-our-team) |
 
 The live apps run on free hosting, so the first visit can take up to a minute.
 

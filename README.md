@@ -1,36 +1,53 @@
-<img src="assets/hero.svg" width="100%" alt="Ifta Kharul Alam Tarit: full-stack developer. Go, Python, Next.js.">
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg"><img src="assets/hero-dark.svg" width="100%" alt="Ifta Kharul Alam Tarit: AI and ML engineer, full-stack developer"></picture>
 
-**I'm Ifta Kharul Alam Tarit, a full-stack developer working in Go, Python, Next.js, React Native and Kotlin.** I build complete products: the database, the API, the web app and the Android app. My work includes forecasting engines, a terrain-matching model, an ext4 file recovery engine and office software for an NGO.
+I'm an **AI and ML engineer and full-stack developer** from Bangladesh. I take a problem from raw data to a product people can open and use.
 
-**Backend** Go, Python, FastAPI, Node.js, Spring Boot<br>
-**Web** Next.js, React, TypeScript, Tailwind CSS<br>
-**Android** Kotlin, React Native, Expo<br>
-**Data and AI** PostgreSQL, PostGIS, MongoDB, PyTorch, LightGBM, LangGraph
+- **AI and ML engineer.** I train models, build LLM agents and prepare the datasets behind them: terrain matching for Mars and the Moon, sales forecasting, and a trend agent for Bangladeshi e-commerce.
+- **Full-stack developer.** I build the database, the API and the interface in Go, Python, Next.js and Node.js.
+- **Android developer.** I build field and office apps in Kotlin and React Native.
 
-### Selected work
+## AI and machine learning
 
 <p>
-<a href="https://github.com/ikat5/GeoNexus"><img src="assets/geonexus.svg" width="410" alt="GeoNexus: find the place on Earth that looks most like a spot on Mars or the Moon"></a>
-<a href="https://github.com/ikat5/forensic_tools"><img src="assets/files-recovery.svg" width="410" alt="Files Recovery: a Linux desktop app that brings back deleted files"></a>
-<a href="https://github.com/ikat5/Smartsales"><img src="assets/smartsales.svg" width="410" alt="SmartSales: sales forecasts, hotspots and routes on the web, with an Android app for the field team"></a>
-<a href="https://www.brikkhobondhonsongstha.org"><img src="assets/brikkho-bondhon.svg" width="410" alt="Brikkho Bondhon Songstha: Android app that runs an NGO office"></a>
+<a href="https://github.com/ikat5/GeoNexus"><picture><source media="(prefers-color-scheme: light)" srcset="assets/geonexus-light.svg"><img src="assets/geonexus-dark.svg" width="410" alt="GeoNexus: find the place on Earth that looks most like a spot on Mars or the Moon"></picture></a>
+<a href="https://github.com/ikat5/Smartsales"><picture><source media="(prefers-color-scheme: light)" srcset="assets/smartsales-light.svg"><img src="assets/smartsales-dark.svg" width="410" alt="SmartSales: machine learning for sales forecasts, hotspots and routes"></picture></a>
+<a href="https://github.com/ikat5/ecommerce-trending-agent"><picture><source media="(prefers-color-scheme: light)" srcset="assets/trend-agent-light.svg"><img src="assets/trend-agent-dark.svg" width="410" alt="Trend Agent: an AI agent that finds trending products in Bangladesh"></picture></a>
+<a href="https://github.com/ikat5/mars_moon_earth_dataset"><picture><source media="(prefers-color-scheme: light)" srcset="assets/dataset-light.svg"><img src="assets/dataset-dark.svg" width="410" alt="Mars, Moon and Earth dataset: 2.7 million terrain cells"></picture></a>
 </p>
 
-| Project | What is inside | Try it |
-|---|---|---|
-| **[GeoNexus](https://github.com/ikat5/GeoNexus)** | Compares real elevation data with about 1.4 million Earth cells, then drives a rover on both worlds. React, Python, PyTorch. Built with Team G_SQUAD. | [Live app](https://ikat5-geonexus.hf.space) |
-| **[Files Recovery](https://github.com/ikat5/forensic_tools)** | Reads ext4 inodes, the jbd2 journal and raw file signatures to rebuild deleted files. Go. | [Download .deb](https://github.com/ikat5/forensic_tools/releases/tag/v1.0.0) |
-| **[SmartSales](https://github.com/ikat5/Smartsales)** | Six planning engines for companies in Sylhet, Bangladesh. I also built its Kotlin [Android app](https://github.com/ikat5/Smartsales/tree/main/mobile/android) for shops, dealers and salesmen, with location tracking that works offline. FastAPI, LightGBM, OR-Tools, PostGIS, Next.js. Team project. | [Live site](https://smartsales-web.onrender.com) |
-| **Brikkho Bondhon Songstha** | Bilingual (বাংলা / English) Android app for a Bangladeshi NGO, with a dashboard for each staff role. I build the Android app and share the backend work with Mehedi Hasan, who builds the website. I am an Associate Officer in the ICT Department. React Native, Expo, Node.js, Express, MongoDB, Redis. Private code. | [NGO website](https://www.brikkhobondhonsongstha.org)<br>[Team](https://www.brikkhobondhonsongstha.org/meet-our-team) |
+- **[GeoNexus](https://ikat5-geonexus.hf.space)** ranks about 1.4 million Earth cells with a SimCLR encoder trained without labels, then re-ranks the best 200 by landform. NASA Space Apps Challenge 2026, Team G_SQUAD.<br>`PyTorch` `self-supervised learning` `geospatial` `React`
+- **[SmartSales](https://smartsales-web.onrender.com)** forecasts demand 8 weeks ahead with likely ranges and reasons, and maps where each product should sell. I built the planning engines and the [Android app](https://github.com/ikat5/Smartsales/tree/main/mobile/android). Team project.<br>`LightGBM` `SHAP` `conformal prediction` `OR-Tools` `FastAPI` `Kotlin`
+- **[Trend Agent](https://github.com/ikat5/ecommerce-trending-agent)** combines vector search, keyword search and live web results, then explains why a product is trending.<br>`LangGraph` `RAG` `pgvector` `Groq`
+- **[Mars, Moon and Earth dataset](https://github.com/ikat5/mars_moon_earth_dataset)** joins terrain, climate, gravity and chemistry data into one table for each world, with up to 92 features per cell. It powers GeoNexus. Team dataset.<br>`data science` `Parquet` `DuckDB` `NASA PDS`
 
-The live apps run on free hosting, so the first visit can take up to a minute.
+## Products
 
-<br>
+<p>
+<a href="https://github.com/ikat5/forensic_tools"><picture><source media="(prefers-color-scheme: light)" srcset="assets/files-recovery-light.svg"><img src="assets/files-recovery-dark.svg" width="410" alt="Files Recovery: a Linux desktop app that brings back deleted files"></picture></a>
+<a href="https://www.brikkhobondhonsongstha.org"><picture><source media="(prefers-color-scheme: light)" srcset="assets/brikkho-bondhon-light.svg"><img src="assets/brikkho-bondhon-dark.svg" width="410" alt="Brikkho Bondhon Songstha: Android app that runs an NGO office"></picture></a>
+</p>
 
-### More projects
+- **[Files Recovery](https://github.com/ikat5/forensic_tools/releases/tag/v1.0.0)** rebuilds deleted files from ext4 inodes, the jbd2 journal and raw file signatures. Ready to install on Ubuntu and Linux Mint.<br>`Go` `ext4` `digital forensics` `GTK`
+- **[L-Split](https://lsplit.vercel.app)** splits bills in groups and shows who owes whom. [Code](https://github.com/ikat5/lsplit)<br>`Spring Boot` `React` `PostgreSQL`
+- **[Onkuron](https://github.com/ikat5/Onkuron)** is a course platform with video lessons, payment checks and messaging.<br>`Next.js` `TypeScript` `MongoDB`
+- **[Process and Thread Monitor](https://github.com/ikat5/proces-thread-monitor)** shows Linux processes, threads and CPU registers live.<br>`Go` `React` `Linux`
 
-- **[L-Split](https://github.com/ikat5/lsplit)**: split bills in groups and see who owes whom. Spring Boot, React, PostgreSQL. [Live](https://lsplit.vercel.app)
-- **[Onkuron](https://github.com/ikat5/Onkuron)**: course platform with video lessons, payment checks and messaging. Next.js, MongoDB.
-- **[Process & Thread Monitor](https://github.com/ikat5/proces-thread-monitor)**: live view of Linux processes, threads and CPU registers. Go, React.
-- **[E-commerce Trend Agent](https://github.com/ikat5/ecommerce-trending-agent)**: finds trending products in Bangladesh in Bangla, Banglish or English. LangGraph, pgvector.
-- **[Mars, Moon and Earth dataset](https://github.com/ikat5/mars_moon_earth_dataset)**: 2.7 million terrain cells from NASA and other public sources.
+## Experience
+
+**Associate Officer, ICT Department · [Brikkho Bondhon Songstha](https://www.brikkhobondhonsongstha.org/meet-our-team)**<br>
+<sub>Environmental NGO in Bangladesh</sub>
+
+- Build the bilingual (বাংলা / English) **Android app** that staff use for projects, hiring, tasks and approvals.
+- Share the **backend** with Mehedi Hasan, who builds the website. The code is private.
+
+## Toolbox
+
+| | |
+|---|---|
+| **AI and ML** | `PyTorch` `LightGBM` `scikit-learn` `SHAP` `LangGraph` `RAG` `pgvector` `pandas` |
+| **Backend** | `Go` `Python` `FastAPI` `Node.js` `Express` `Spring Boot` |
+| **Web** | `Next.js` `React` `TypeScript` `Tailwind CSS` |
+| **Android** | `Kotlin` `React Native` `Expo` |
+| **Data** | `PostgreSQL` `PostGIS` `MongoDB` `Redis` `Parquet` |
+
+<sub>The live apps run on free hosting, so the first visit can take up to a minute.</sub>

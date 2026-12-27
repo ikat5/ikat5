@@ -12,6 +12,6 @@
 <text x="780" y="40" font-size="22" fill="#ff7a45" text-anchor="end">Mars</text><text x="780" y="252" font-size="22" fill="#4cc2ff" text-anchor="end">Earth</text>
 <path d="M2 270H818" stroke="#1f2933" stroke-width="2"/>
 <text x="40" y="328" font-size="38" font-weight="700" fill="#eef3f7">GeoNexus</text>
-<text x="780" y="326" font-size="23" fill="#ff7a45" text-anchor="end">NASA Space Apps 2026</text>
+<text x="780" y="326" font-size="23" fill="#ff7a45" text-anchor="end">Self-supervised ML</text>
 <text x="40" y="376" font-size="27" fill="#9fb0bf">Click a spot on Mars or the Moon and see</text><text x="40" y="414" font-size="27" fill="#9fb0bf">which place on Earth looks most like it.</text>
 </svg>
